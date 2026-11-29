@@ -1,0 +1,22 @@
+# Formato: una linea por registro, separado por comas. El orden de las lineas no importa.
+# PELICULA,titulo,anio,genero,duracionMinutos,director
+# SERIE,titulo,anio,genero
+# DOCUMENTAL,titulo,anio,genero,duracionMinutos,tema
+# TEMPORADA,tituloSerie,numero,episodios,duracionEpisodioMinutos
+# ACTOR,nombre,nacionalidad,tituloPeliculaOSerie
+# INVESTIGADOR,nombre,especialidad,tituloDocumental
+PELICULA,Inception,2010,Ciencia ficción,148,Christopher Nolan
+PELICULA,Parasite,2019,Drama,132,Bong Joon-ho
+SERIE,Breaking Bad,2008,Drama
+SERIE,Stranger Things,2016,Ciencia ficción
+DOCUMENTAL,Planeta Tierra,2006,Naturaleza,550,Vida salvaje
+DOCUMENTAL,Cosmos,2014,Ciencia,570,Astronomía
+TEMPORADA,Breaking Bad,1,7,47
+TEMPORADA,Breaking Bad,2,13,47
+TEMPORADA,Stranger Things,1,8,50
+ACTOR,Leonardo DiCaprio,Estadounidense,Inception
+ACTOR,Song Kang-ho,Surcoreana,Parasite
+ACTOR,Bryan Cranston,Estadounidense,Breaking Bad
+ACTOR,Millie Bobby Brown,Británica,Stranger Things
+INVESTIGADOR,David Attenborough,Zoología,Planeta Tierra
+INVESTIGADOR,Neil deGrasse Tyson,Astrofísica,Cosmos
